@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+.git
+.gitignore
+*.db
+.env
+.env.local
+node_modules
+frontend/node_modules
+frontend/dist
+.venv
+venv
